@@ -1,0 +1,93 @@
+/* src/assets/styles/index.css */
+
+/* Basic Reset & Box-Sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body Styles */
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa; /* Light grey background */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  color: #212529;
+}
+
+/* Links */
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons (basic styling, you'd extend this with component-specific styles) */
+button {
+  padding: 8px 16px;
+  font-size: 1em;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  transition: background-color 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Form elements */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea,
+select {
+  padding: 10px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 1em;
+  width: 100%;
+  box-sizing: border-box; /* Ensure padding doesn't increase width */
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Basic container/page padding */
+.portfolio-page,
+.template-selection-page,
+.professionals-list-page,
+.portfolio-form-page {
+  padding: 40px 20px; /* Consistent padding for main page content */
+  max-width: 1200px; /* Max width for content readability */
+  margin: 0 auto; /* Center content */
+}
+
+/* Utility classes (optional, but common) */
+.text-center { text-align: center; }
+.margin-bottom-20 { margin-bottom: 20px; }
+.flex-container { display: flex; }
+.flex-center { justify-content: center; align-items: center; }

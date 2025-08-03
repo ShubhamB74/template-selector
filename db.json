@@ -1,0 +1,187 @@
+{
+  "profiles": [
+    {
+      "id": "user1",
+      "templateId": "template1",
+      "hero": {
+        "name": "Alice John",
+        "title": "UX Designer",
+        "tagline": "Crafting intuitive user experiences for impactful products.",
+        "profileImage": "https://as1.ftcdn.net/v2/jpg/02/43/12/34/1000_F_243123463_zTooub557xEWABDLk0jJklDyLSGl2jrr.jpg"
+      },
+      "aboutMe": {
+        "bio": "Alice is a highly skilled UX Designer with 8 years of experience, specializing in creating user-centered designs for web and mobile applications. She excels at translating complex requirements into elegant and intuitive interfaces.",
+        "email": "alice@example.com",
+        "phone": "+1 (555) 111-2222",
+        "location": "San Francisco, CA",
+        "socials": {
+          "linkedin": "https://linkedin.com/in/alicej",
+          "twitter": "https://twitter.com/alicej"
+        }
+      },
+      "skills": [
+        {
+          "name": "Figma"
+        },
+        {
+          "name": "User Research"
+        },
+        {
+          "name": "Wireframing"
+        }
+      ],
+      "services": [
+        {
+          "title": "UI/UX Design",
+          "description": "Comprehensive interface and experience design."
+        }
+      ],
+      "portfolio": [
+        {
+          "title": "E-commerce Redesign",
+          "image": "https://via.placeholder.com/600x350?text=E-commerce+Project",
+          "description": "Led the redesign of a major e-commerce platform.",
+          "link": "#"
+        }
+      ],
+      "testimonials": [
+        {
+          "quote": "Alice’s design insights transformed our product. Highly collaborative and talented!",
+          "clientName": "Sarah Chen"
+        }
+      ],
+      "blog": [
+        {
+          "title": "The Future of UX in AI",
+          "summary": "Exploring how artificial intelligence will shape user experience design.",
+          "link": "#"
+        }
+      ],
+      "contact": {
+        "messageText": "Let’s connect and discuss your next project!",
+        "email": "alice@example.com",
+        "phone": "+1 (555) 111-2222"
+      }
+    },
+    {
+      "id": "user2",
+      "templateId": "template2",
+      "hero": {
+        "name": "Bob Williams",
+        "title": "Full Stack Developer",
+        "tagline": "Building robust, scalable, and efficient web applications.",
+        "profileImage": "https://as2.ftcdn.net/v2/jpg/05/23/62/91/1000_F_523629123_RpAModBJXgCTPfilfYaCIbPaalFIjbvv.jpg"
+      },
+      "aboutMe": {
+        "bio": "Bob is a versatile Full Stack Developer with 10+ years of experience in creating cutting-edge web solutions. He specializes in React, Node.js, and cloud technologies (AWS, Azure) with a strong focus on clean code and performance.",
+        "email": "bob@example.com",
+        "phone": "+1 (555) 333-4444",
+        "location": "New York, NY",
+        "socials": {
+          "github": "https://github.com/bobw",
+          "linkedin": "https://linkedin.com/in/bobw"
+        }
+      },
+      "skills": [
+        {
+          "name": "React"
+        },
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "TypeScript"
+        }
+      ],
+      "services": [
+        {
+          "title": "Full Stack Development",
+          "description": "End-to-end development for web applications."
+        }
+      ],
+      "portfolio": [
+        {
+          "title": "SaaS Platform Backend",
+          "image": "https://via.placeholder.com/600x350?text=SaaS+Backend",
+          "description": "Developed a scalable backend for a multi-tenant SaaS application.",
+          "link": "#"
+        }
+      ],
+      "testimonials": [
+        {
+          "quote": "Bob’s technical expertise is outstanding. He delivered a complex project ahead of schedule.",
+          "clientName": "Chris Davis"
+        }
+      ],
+      "blog": [],
+      "contact": {
+        "messageText": "Looking for a skilled developer? Let’s talk!",
+        "email": "bob@example.com",
+        "phone": "+1 (555) 333-4444"
+      }
+    },
+    {
+      "id": "user3",
+      "templateId": "template2",
+      "hero": {
+        "name": "Mira Murati",
+        "title": "AI Engineer",
+        "tagline": "Researcher and former interim chief executive officer of OpenAI",
+        "profileImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfENZdxNZ4LyqOfxBRucyBJwfsjUcKcTDxuA&s"
+      },
+      "aboutMe": {
+        "bio": "Alice is a highly skilled UX Designer with 8 years of experience, specializing in creating user-centered designs for web and mobile applications. She excels at translating complex requirements into elegant and intuitive interfaces.",
+        "email": "alice@example.com",
+        "phone": "+1 (555) 111-2222",
+        "location": "San Francisco, CA",
+        "socials": {
+          "linkedin": "https://linkedin.com/in/alicej",
+          "twitter": "https://twitter.com/alicej"
+        }
+      },
+      "skills": [
+        {
+          "name": "Figma"
+        },
+        {
+          "name": "User Research"
+        },
+        {
+          "name": "Wireframing"
+        }
+      ],
+      "services": [
+        {
+          "title": "UI/UX Design",
+          "description": "Comprehensive interface and experience design."
+        }
+      ],
+      "portfolio": [
+        {
+          "title": "E-commerce Redesign",
+          "image": "https://via.placeholder.com/600x350?text=E-commerce+Project",
+          "description": "Led the redesign of a major e-commerce platform.",
+          "link": "#"
+        }
+      ],
+      "testimonials": [
+        {
+          "quote": "Alice’s design insights transformed our product. Highly collaborative and talented!",
+          "clientName": "Sarah Chen"
+        }
+      ],
+      "blog": [
+        {
+          "title": "The Future of UX in AI",
+          "summary": "Exploring how artificial intelligence will shape user experience design.",
+          "link": "#"
+        }
+      ],
+      "contact": {
+        "messageText": "Let’s connect and discuss your next project!",
+        "email": "alice@example.com",
+        "phone": "+1 (555) 111-2222"
+      }
+    }
+  ]
+}
